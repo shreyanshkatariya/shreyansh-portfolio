@@ -1,0 +1,319 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Shreyansh Katariya | Web Developer</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #f8fafc;
+      color: #1e293b;
+      line-height: 1.7;
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 18px 8%;
+      background: white;
+      border-bottom: 1px solid #e2e8f0;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    .logo {
+      font-size: 21px;
+      font-weight: bold;
+      color: #2563eb;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #334155;
+      margin-left: 20px;
+      font-size: 14px;
+    }
+
+    nav a:hover {
+      color: #2563eb;
+    }
+
+    .hero {
+      padding: 110px 8%;
+      text-align: center;
+      background: #eef4ff;
+    }
+
+    .hero h1 {
+      font-size: 42px;
+      margin-bottom: 10px;
+    }
+
+    .hero h2 {
+      color: #2563eb;
+      font-size: 23px;
+      margin-bottom: 15px;
+    }
+
+    .hero p {
+      max-width: 620px;
+      margin: auto;
+      color: #64748b;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 25px;
+      padding: 11px 25px;
+      background: #2563eb;
+      color: white;
+      text-decoration: none;
+      border-radius: 6px;
+    }
+
+    section {
+      padding: 65px 8%;
+    }
+
+    .section-title {
+      font-size: 27px;
+      margin-bottom: 25px;
+      text-align: center;
+    }
+
+    .about {
+      max-width: 750px;
+      margin: auto;
+      text-align: center;
+      color: #64748b;
+    }
+
+    .skills {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .skills span {
+      background: white;
+      border: 1px solid #e2e8f0;
+      padding: 10px 18px;
+      border-radius: 6px;
+      font-size: 14px;
+    }
+
+    .project {
+      max-width: 650px;
+      margin: auto;
+      padding: 25px;
+      background: white;
+      border: 1px solid #e2e8f0;
+      border-radius: 10px;
+    }
+
+    .project h3 {
+      color: #2563eb;
+      margin-bottom: 10px;
+    }
+
+    .project p {
+      color: #64748b;
+      margin-bottom: 8px;
+    }
+
+    .education {
+      text-align: center;
+      color: #64748b;
+    }
+
+    .contact {
+      text-align: center;
+      background: #eef4ff;
+    }
+
+    .contact p {
+      margin: 12px 0;
+    }
+
+    .contact a {
+      color: #2563eb;
+      text-decoration: none;
+    }
+
+    .contact a:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: white;
+      color: #64748b;
+      font-size: 13px;
+    }
+
+    @media (max-width: 600px) {
+      nav {
+        flex-direction: column;
+        gap: 12px;
+      }
+
+      nav a {
+        margin: 0 6px;
+      }
+
+      .hero h1 {
+        font-size: 32px;
+      }
+
+      section {
+        padding: 50px 6%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <nav>
+    <div class="logo">Shreyansh.</div>
+
+    <div>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <h1>Hi, I'm Shreyansh Katariya</h1>
+    <h2>Web Developer</h2>
+
+    <p>
+      A BCA student passionate about web development,
+      building practical projects and learning new technologies.
+    </p>
+
+    <a href="#projects" class="btn">Explore My Work</a>
+  </header>
+
+  <section id="about">
+    <h2 class="section-title">About Me</h2>
+
+    <p class="about">
+      I am a BCA student at SASCMA College, Surat.
+      I enjoy developing web applications and exploring
+      modern technologies. I am continuously improving
+      my technical skills through practical projects.
+    </p>
+  </section>
+
+  <section id="skills">
+    <h2 class="section-title">Technical Skills</h2>
+
+    <div class="skills">
+      <span>HTML5</span>
+      <span>CSS3</span>
+      <span>JavaScript</span>
+      <span>Bootstrap 5</span>
+      <span>PHP</span>
+      <span>MySQL</span>
+      <span>AJAX</span>
+      <span>React.js</span>
+      <span>MongoDB</span>
+      <span>CodeIgniter 4</span>
+      <span>Git & GitHub</span>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2 class="section-title">Featured Project</h2>
+
+    <div class="project">
+      <h3>WFS / Livizo Project</h3>
+
+      <p>
+        A web-based project involving vendor management
+        and an analytics dashboard.
+      </p>
+
+      <p>
+        <strong>Technologies:</strong>
+        PHP, CodeIgniter 4, MySQL, React.js and MongoDB.
+      </p>
+    </div>
+  </section>
+
+  <section id="education">
+    <h2 class="section-title">Education</h2>
+
+    <div class="education">
+      <h3>Bachelor of Computer Applications (BCA)</h3>
+      <p>SASCMA College, Surat</p>
+      <p>Veer Narmad South Gujarat University (VNSGU)</p>
+      <p>Expected Graduation: 2027</p>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2 class="section-title">Let's Connect</h2>
+
+    <p>Feel free to connect with me.</p>
+
+    <p>
+      Phone:
+      <a href="tel:+919979989811">+91 99799 89811</a>
+    </p>
+
+    <p>
+      WhatsApp:
+      <a href="https://wa.me/919979989811" target="_blank">
+        Chat on WhatsApp
+      </a>
+    </p>
+
+    <p>
+      Email:
+      <a href="mailto:shreyanshhkatariyaa@gmail.com">lala@gmail.com</a>
+    </p>
+
+    <p>
+      GitHub:
+      <a href="https://github.com/shreyanshkatariya"
+         target="_blank">Visit Profile</a>
+    </p>
+
+    <p>
+      LinkedIn:
+      <a href="https://www.linkedin.com/in/shreyansh-katariya/"
+         target="_blank">Visit My LinkedIn</a>
+    </p>
+
+    <p>
+      Resume:
+      <a href="resume.pdf" target="_blank">View My Resume</a>
+    </p>
+  </section>
+
+  <footer>
+    © 2026 Shreyansh Katariya. All rights reserved.
+  </footer>
+
+</body>
+</html>
